@@ -27,7 +27,7 @@ The game features a quiet, minimalist board with flipped cards. The player flips
 
 ## Project Status
 
-![Completed](https://img.shields.io/badge/Completed%20(1--Day%20Jam)-239120?style=flat)
+![Completed](https://img.shields.io/badge/Completed%20(1--Week%20Jam)-239120?style=flat)
 
 - **Completed:** Core gameplay loop, card logic, animations, sound effects, difficulty modes, and basic user interface.
 
