@@ -6,7 +6,7 @@
 ![2D](https://img.shields.io/badge/2D-0078D6?style=flat)
 ![Completed](https://img.shields.io/badge/Completed-239120?style=flat)
 
-This project is a small, atmospheric symbol-matching game, created in a single day using the **Godot 3** engine. The focus is on simplicity, a relaxed pace, and a cozy visual atmosphere, rather than mechanical complexity.
+This project is a small, atmospheric symbol-matching game, created in a single week using the **Godot 3** engine. The focus is on simplicity, a relaxed pace, and a cozy visual atmosphere, rather than mechanical complexity.
 
 ---
 
@@ -19,9 +19,9 @@ The game features a quiet, minimalist board with flipped cards. The player flips
 ## Key Features
 
 - **Classic Memory Gameplay:** Flip cards, find pairs, and clear the board.
-- **Atmospheric Design:** Soft lighting, smooth animation, and a calm color scheme create a tranquil atmosphere.
-- **Responsive Interaction:** Subtle UI feedback, card flip animations, and subtle sound effects enhance the tactile sensation of every action.
-- **Lightweight Structure:** A compact project, created in a single day, with an emphasis on quality and atmosphere over scale.
+- **Atmospheric Design:** Soft lighting and smooth animation create a tranquil atmosphere.
+- **Responsive Interaction:** Subtle UI feedback, card flip animations, and sound effects enhance the tactile sensation of every action.
+- **Lightweight Structure:** A compact project, created in a single week, with an emphasis on quality and atmosphere over scale.
 
 ---
 
@@ -30,7 +30,6 @@ The game features a quiet, minimalist board with flipped cards. The player flips
 ![Completed](https://img.shields.io/badge/Completed%20(1--Day%20Jam)-239120?style=flat)
 
 - **Completed:** Core gameplay loop, card logic, animations, sound effects, difficulty modes, and basic user interface.
-- **Future Plans:** Additional card themes and background effects were excluded due to the development time limit (one day).
 
 ---
 
