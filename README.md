@@ -5,8 +5,15 @@
 ![GDScript](https://img.shields.io/badge/GDScript-355570?style=flat&logo=godotengine&logoColor=white)
 ![2D](https://img.shields.io/badge/2D-0078D6?style=flat)
 ![Completed](https://img.shields.io/badge/Completed-239120?style=flat)
+![Mouse & Touch](https://img.shields.io/badge/Mouse%20%26%20Touch-8A2BE2?style=flat)
 
 This project is a small, atmospheric symbol-matching game, created in a single week using the **Godot 3** engine. The focus is on simplicity, a relaxed pace, and a cozy visual atmosphere, rather than mechanical complexity.
+
+## Screenshots
+
+| Start screen | Six-by-six card grid |
+| :---: | :---: |
+| [![Start screen](docs/screenshots/title.png)](docs/screenshots/title.png) | [![Six-by-six card grid](docs/screenshots/board.png)](docs/screenshots/board.png) |
 
 ---
 
